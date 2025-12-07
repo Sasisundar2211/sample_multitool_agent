@@ -49,13 +49,23 @@ Follow these instructions to get your agent up and running.
 
 ### 🏃‍♂️ Usage
 
+**Command Line Interface:**
+
 Run the agent using the ADK CLI:
 
 ```bash
 adk run multi_tool_agent
 ```
 
-Once the agent is running, you can interact with it via the command line:
+**Web Interface:**
+
+To run the agent with a web interface, use the following command:
+
+```bash
+adk web --port 8000
+```
+
+Once the agent is running, you can interact with it via the command line or the web UI:
 
 ```text
 [user]: What's the weather in New York?
@@ -80,4 +90,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-_Built with ❤️ using Google ADK_
+_Built using Google ADK_
