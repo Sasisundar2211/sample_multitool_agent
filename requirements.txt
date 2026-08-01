@@ -1,1 +1,2 @@
 google-adk>=1.0,<2.0
+tzdata>=2024.1
