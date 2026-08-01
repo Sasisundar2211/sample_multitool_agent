@@ -4,6 +4,8 @@
 ![Google ADK](https://img.shields.io/badge/Google-ADK-green)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
+> **Project status:** reproducible learning project. Weather responses are deterministic demo data; time responses use IANA time zones. Supported cities: New York, London, Tokyo, Mumbai, and San Francisco.
+
 A powerful, multi-tool AI agent built with **Google's Agent Development Kit (ADK)**. This agent is capable of intelligently retrieving real-time weather information and current local time for supported cities, showcasing the power of LLM-driven tool use.
 
 ## ✨ Features
@@ -28,13 +30,13 @@ Follow these instructions to get your agent up and running.
 1.  **Clone the repository** (if applicable) or navigate to your project directory:
 
     ```bash
-    cd agent
+    cd sample_multitool_agent
     ```
 
 2.  **Install dependencies**:
 
     ```bash
-    pip install google-adk
+    pip install -r requirements.txt
     ```
 
     _(Note: Ensure you have the ADK installed. If available on PyPI, use `pip install google-adk`. Otherwise, follow the specific ADK installation guide.)_
