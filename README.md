@@ -6,7 +6,7 @@
 
 > **Project status:** reproducible learning project. Weather responses are deterministic demo data; time responses use IANA time zones. Supported cities: New York, London, Tokyo, Mumbai, and San Francisco.
 
-A powerful, multi-tool AI agent built with **Google's Agent Development Kit (ADK)**. This agent is capable of intelligently retrieving real-time weather information and current local time for supported cities, showcasing the power of LLM-driven tool use.
+A multi-tool learning agent built with **Google's Agent Development Kit (ADK)**. It routes weather and time questions to focused tools: weather uses deterministic demo fixtures, while time uses IANA time zones for supported cities. The project demonstrates LLM-driven tool routing without claiming a live weather data integration.
 
 ## ✨ Features
 
